@@ -1,0 +1,282 @@
+body {
+  font-family: "Nunito Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+     overflow-x: hidden;
+}
+.nav-link:hover {
+  background-color: #aedcf7;
+  border-radius: 50px;
+}
+.btn-dev {
+  background-color: transparent;
+  border-radius: 30px;
+  border: none;
+}
+.btn-dev:hover {
+  color: #0056f6;
+  border: 0.5px solid #9ca3af;
+  border-radius: 30px;
+  transition: 0.2s ease;
+}
+
+.btn-help {
+  background-color: transparent;
+  border: none;
+  border-radius: 30px;
+  margin-right: 15px;
+  padding: 5px 10px;
+}
+.btn-help:hover {
+  color: #0056f6;
+  border: 0.5px solid #9ca3af;
+  border-radius: 30px;
+  transition: 0.2s ease;
+}
+
+.btn-log {
+  background: transparent;
+  border: 1.5px solid darkblue;
+  color: darkblue;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 8px 15px;
+  border-radius: 25px;
+  margin-right: 12px;
+}
+.btn-log:hover {
+  color: #0070ba;
+  border-color: #0070ba;
+}
+.btn-sign {
+  background-color: darkblue;
+  border: 1.5px solid darkblue;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 10px 24px;
+  border-radius: 24px;
+}
+
+.btn-sign:hover {
+  background-color: #0070ba;
+  color: white;
+}
+.hero-sec {
+  background-color: #142c8e;
+}
+.hero-sec h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.hero-sec a {
+  display: block;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  color: #099cfe;
+  text-decoration: none;
+}
+
+.hero-sec a:hover {
+  text-decoration: underline;
+}
+
+.hero-sec p {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #f9f9f9;
+}
+
+.vr {
+  border-left: 2px solid #ccc;
+  height: auto;
+}
+.qr-code {
+  margin-top: 40px;
+}
+
+.phone-input{
+    height: 55px;
+    margin-top: 30px;
+}
+.Send-btn {
+  background-color: #ffc439;
+  border: none;
+  color: #2c2e2f;
+  font-weight: 600;
+  padding: 12px 35px;
+  border-radius: 30px;
+  height: 50px;
+}
+
+.Send-btn:hover {
+  background-color: #fbb614;
+  color: #2c2e2f;
+}
+.Lit-para{
+    color: #fff;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+.phone-img{
+    padding-top:145px ;
+    margin-left: -160px;
+
+}
+.Need-to{
+    padding-top: 50px;
+    font-size:20px ;
+    margin-bottom: 30px;
+}
+.grid1-h1{
+  font-size: 40px;
+}
+.grid1-img{
+  height:350 px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+.content-section{
+    display: flex;
+      flex-direction: column;
+      justify-content: center;
+}
+.container-grid1{
+  padding-top:11vh ;
+}
+.container-grid2{
+  padding-top:11vh ;
+
+}
+
+.container-grid3{
+  padding-top:18vh ;
+
+}
+
+.container-grid4{
+  padding-top:18vh ;
+
+}
+.grid2-h1{
+font-size: 40px;
+  letter-spacing: -1px;
+}
+.grid2-img{
+  
+  height: 450px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+.grid2-h5{
+  font-size: 26px;
+}
+.grid3-h1{
+   
+font-size: 40px;
+  letter-spacing: -1px;
+}
+
+.grid3-img{
+  height: 450px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.grid4-h1{
+   
+font-size: 40px;
+  letter-spacing: -1px;
+}
+
+.grid4-img{
+  height: 400px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.grid5-h1{
+   
+font-size: 40px;
+  letter-spacing: -1px;
+}
+
+.grid5-img{
+  height: 450px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+.custom-bg{
+  background: #142c8e;
+}
+.num-h2{
+  color: #fff;
+  font-size: 55px;
+}
+.num-btn{
+  background-color: #fff;
+  color: #0056f6;
+  border: none;
+  border-radius: 40px;
+  padding: 15px 80px;
+  margin-bottom: 30px;
+}
+.num-btn:hover{
+  background: #0070ba;
+  color: white;
+  transition: 0.3s ease;
+}
+.digit{
+    background-color:#1073EC;   
+    color: white;                
+    font-size: 2rem;             
+    font-weight: bold;
+    padding: 10px 17px;
+    margin: 2px;
+    border-radius: 10px;         
+    display: inline-block;
+}
+.footer-bg{
+    margin: 150px;
+}
+        
+        .footer-links a {
+            color: #142c8e;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        .footer-bottom-links a {
+             color: #142c8e;
+             text-decoration: none;
+             font-weight: 500;
+             font-size: 0.9rem;
+        }
+        .footer-bottom-links a:hover {
+            text-decoration: underline;
+        }
+        .copyright-text {
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+        .paypal-logo {
+            width: 120px;
+        }
+        .country-flag {
+            width: 28px;
+            height: 20px;
+            border: 1px solid #ddd;
+        }
+        .footer-divider {
+            border-top: 1px solid #000000;
+        }
+        @media (max-width: 767px) {
+           .phone-img{
+            display: none;
+           }
+        }
